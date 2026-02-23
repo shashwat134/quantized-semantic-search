@@ -1,0 +1,6 @@
+model_name: "mixedbread-ai/mxbai-embed-large-v1"
+top_k: 10
+rescore_multiplier: 100
+binary_index_path: "index/binary_index.faiss"
+int8_embeddings_path: "embeddings/int8/"
+metadata_path: "data/processed/metadata.jsonl"
